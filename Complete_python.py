@@ -73,3 +73,12 @@ print(x<=y)
 print(3+4j==5+3j) # complex number supported for only equal operator.it do not valid for relational operators
 
 '''
+# LOGICAL OPERATORS ------------------
+'''
+x=8
+y=3
+print(x==y and x<y)
+print(x==y or x<y)
+print(not(False))
+print(not(True))
+'''
